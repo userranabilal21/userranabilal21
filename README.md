@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Rana Bilal Irfan
+# 👋 Hi, I'm Rana Muhammad Bilal Irfan
 
 <p align="center">
   <img src="./assets/coding-animation.gif" width="400" alt="Developer working on a laptop animation" />
